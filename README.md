@@ -1,6 +1,6 @@
 # 🧪 Projeto de Testes Manuais - SauceDemo
 
-Este repositório foi criado com o objetivo de **estudar e praticar QA (Quality Assurance)** através de testes manuais no site [SauceDemo](https://www.saucedemo.com/v1/).  
+Este repositório foi criado com o objetivo de **estudar e praticar QA (Quality Assurance)** através de testes manuais no site [SauceDemo](https://www.saucedemo.com/v1/index.html).  
 Aqui você encontrará **casos de teste documentados** em Gherkin e **bug reports detalhados** para treinar como seria a rotina de um QA em um projeto real.
 
 ---
@@ -61,7 +61,7 @@ Cada bug foi registrado em uma **tabela de bug report** contendo:
 ## 💻 Ambiente de teste
 
 - **Sistema:** Aplicação Web de Cadastro de Usuários  
-- **URL:** https://front.serverest.dev/cadastrarusuarios
+- **URL:** https://www.saucedemo.com/v1/index.html
 - **Navegador utilizado:** Google Chrome Versão 137.0.7151.104 (Versão oficial) 64 bits
 - **Sistema Operacional:** Windows 11  
 
